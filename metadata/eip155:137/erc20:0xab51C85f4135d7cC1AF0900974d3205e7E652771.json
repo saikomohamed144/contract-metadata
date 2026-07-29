@@ -1,0 +1,7 @@
+{
+  "name": "OrbitSwap",
+  "symbol": "ORBIT",
+  "decimals": 18,
+  "erc20": true,
+  "logo": "./icons/eip155:137/erc20:0xab51C85f4135d7cC1AF0900974d3205e7E652771.png"
+}
